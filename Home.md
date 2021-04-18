@@ -14,3 +14,7 @@
 
 <a id="upload-video"/>Upload video</a>
 
+![Upload video icon](https://github.com/chags1313/D-BAMLT/blob/main/docs/upload.PNG)
+
+
+
