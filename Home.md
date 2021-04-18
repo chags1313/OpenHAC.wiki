@@ -34,7 +34,7 @@
 
 * Body pose
 
-* Heartrate
+* Heart rate
 
 
 
