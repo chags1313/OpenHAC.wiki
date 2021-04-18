@@ -32,9 +32,13 @@
 
 ![Face-head-gaze button](https://github.com/chags1313/D-BAMLT/blob/main/docs/Screenshot%202021-04-18%20161822.png?raw=true)
 
+** Output: CSV file with facial landmarks, gaze angle, head pose angle, action unit intensities, action unit presence
+
 * Body pose
+** Output: CSV file with 15 body key point landmarks per video frame
 
 * Heart rate
+** Output: CSV file with HR and accuracy of model per per video frame
 
 
 
