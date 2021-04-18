@@ -32,6 +32,10 @@
 
 ![Face-head-gaze button](https://github.com/chags1313/D-BAMLT/blob/main/docs/Screenshot%202021-04-18%20161822.png?raw=true)
 
+* Body pose
+
+* Heartrate
+
 
 
 ### <a id="train"/>Train machine learning classifier</a>
