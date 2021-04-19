@@ -2,8 +2,7 @@
 
 
 ### Getting started
-* [Upload and view video](#upload-video)
-* [Extract digital biomarkers](#extract-digital)
+* Extract digital biomarkers
 * [Train machine learning classifier](#train)
 * [Load and deploy machine learning classifier](#load)
 
