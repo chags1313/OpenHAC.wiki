@@ -24,5 +24,11 @@ Choose classifier based on model metrics and assess performance after automatic 
 
 
 ***
+### Plot
+View performance and interpretation plots.
+![](https://github.com/chags1313/D-BAMLT/blob/main/docs/plot.gif)
+
+
+***
 ### Predict on unseen data and save model for future deployment
 ![](https://github.com/chags1313/D-BAMLT/blob/main/docs/Recording%20%2014.gif)
