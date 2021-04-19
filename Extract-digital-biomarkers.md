@@ -1,4 +1,4 @@
-## Getting started
+## Usage
 ### Add notes
 Enter key project information.
 ![Add notes for new project](https://github.com/chags1313/D-BAMLT/blob/main/docs/new.gif)
