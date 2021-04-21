@@ -2,6 +2,8 @@
 
 
 ### Getting started
+* [Installation](https://github.com/chags1313/D-BAMLT/wiki/Installation)
+* [Features](https://github.com/chags1313/D-BAMLT/wiki/Features)
 * [Extract digital biomarkers](https://github.com/chags1313/D-BAMLT/wiki/Extract-digital-biomarkers)
 * [Train and save classifier](https://github.com/chags1313/D-BAMLT/wiki/Train-and-save-classifier)
 
