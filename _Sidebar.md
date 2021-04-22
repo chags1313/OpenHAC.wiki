@@ -1,1 +1,0 @@
-D-BAMLTv1.0 pre release [manual](https://docs.google.com/document/d/1MH35Cr2C3-w5kdBM7Y4qhl9QNo17N5et8v9zS855bQM/edit?usp=sharing)
